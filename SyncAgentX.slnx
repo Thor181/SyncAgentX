@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SyncAgentX.Core/SyncAgentX.Core.csproj" />
+  <Project Path="SyncAgentX.Interfaces/SyncAgentX.Interfaces.csproj" />
+  <Project Path="SyncAgentX.Server/SyncAgentX.Server.csproj" />
+  <Project Path="SyncAgentX.WindowsClient/SyncAgentX.WindowsClient.csproj" />
+</Solution>

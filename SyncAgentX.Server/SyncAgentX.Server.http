@@ -1,0 +1,6 @@
+@SyncAgentX.Server_HostAddress = http://localhost:5004
+
+GET {{SyncAgentX.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

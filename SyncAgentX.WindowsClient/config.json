@@ -1,0 +1,5 @@
+{
+	"ServerUrl": "https://localhost:7146/hub",
+	"ClientId": "Workstation-42",
+	"PluginsPath": "Plugins"
+}
